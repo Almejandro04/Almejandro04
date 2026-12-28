@@ -21,19 +21,24 @@ Reproducible book-data acquisition and retrieval research. I built the downloade
 
 The project captured 1,000 HTML records and used a reproducible 50-book sample for local LLM evaluation.
 
-[![Extraction accuracy and latency comparison (team evaluation)](https://raw.githubusercontent.com/Vladimirjon/Data_Acquisition/main/data/processed/m5_accuracy_latency.png)](https://github.com/Vladimirjon/Data_Acquisition/blob/main/docs/m5_results.md)
-
 ### [Pórtika — EduTech Hackathon by n8n](https://github.com/Vladimirjon/edutech26-t3-fabatech)
 **JavaScript · Vite · n8n · Supabase · GitHub Actions**
 
 Attendance and absence-management prototype. I contributed the check-in app ([PR #31](https://github.com/Vladimirjon/edutech26-t3-fabatech/pull/31)), live attendance dashboard ([PR #36](https://github.com/Vladimirjon/edutech26-t3-fabatech/pull/36)) and automated workflow deployment / smoke checks ([PR #35](https://github.com/Vladimirjon/edutech26-t3-fabatech/pull/35)).
 
-[![Pórtika team architecture](https://raw.githubusercontent.com/Vladimirjon/edutech26-t3-fabatech/main/docs/arquitectura.png)](https://github.com/Vladimirjon/edutech26-t3-fabatech/blob/main/docs/arquitectura.png)
-
 ### [FiQA — Information Retrieval](https://github.com/Vladimirjon/fiqa-information-retrieval)
 **Python · Streamlit · Retrieval evaluation**
 
 I developed a metrics dashboard to compare seven retrieval configurations and refined its filters, tables and navigation ([PR #37](https://github.com/Vladimirjon/fiqa-information-retrieval/pull/37), [PR #40](https://github.com/Vladimirjon/fiqa-information-retrieval/pull/40)). I also contributed to the reproducible exploratory analysis and technical report.
+
+<details>
+<summary>Project visuals: evaluation results and architecture</summary>
+
+[![Extraction accuracy and latency comparison (team evaluation)](https://raw.githubusercontent.com/Vladimirjon/Data_Acquisition/main/data/processed/m5_accuracy_latency.png)](https://github.com/Vladimirjon/Data_Acquisition/blob/main/docs/m5_results.md)
+
+[![Pórtika team architecture](https://raw.githubusercontent.com/Vladimirjon/edutech26-t3-fabatech/main/docs/arquitectura.png)](https://github.com/Vladimirjon/edutech26-t3-fabatech/blob/main/docs/arquitectura.png)
+
+</details>
 
 ## Technical toolkit
 
