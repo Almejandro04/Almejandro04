@@ -1,23 +1,20 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-static.jpg">
-  <img src="./assets/banner-motion.gif" width="100%" alt="Jorge Torres — Computer Science · Python, Data and Automation">
-</picture>
+<img src="./assets/banner-static.jpg" width="100%" alt="Jorge Torres — Computer Science · Python, Data and Automation">
 
-## About me
+## <img src="./assets/arch-mark.svg" width="33" height="24" alt=""> 01 · About me
 
-Computer Science student (7th semester) at **Escuela Politécnica Nacional**, Quito, Ecuador. I build software that connects data, automation and reliable applications.
+I'm **Jorge Torres**, a seventh-semester Computer Science student at Escuela Politécnica Nacional in Quito, Ecuador. My interests lie at the intersection of backend engineering, data and automation.
 
-**Python · SQL · Backend development · Automation · CI/CD**
+During my IT infrastructure and operations internship, I worked on internal reporting applications, databases and automated CI/CD workflows. I'm also an Oracle Cloud Infrastructure 2025 Certified Foundations Associate.
 
-- IT infrastructure and operations internship: internal Flask/SQL Server reporting applications, Azure Pipelines, PowerShell and Oracle SQL execution.
-- Oracle Cloud Infrastructure 2025 Certified Foundations Associate.
-- Open to paid remote or hybrid internships and junior software engineering roles.
+**Currently exploring:** Python · Information retrieval · Backend engineering · Cloud & automation
 
-[LinkedIn](https://www.linkedin.com/in/jorge-torres-maldonado-7b69a4275/) · [GitHub repositories](https://github.com/Almejandro04?tab=repositories)
+**Open to:** Paid remote or hybrid internships and junior software engineering roles.
 
-## Selected engineering work
+[LinkedIn ↗](https://www.linkedin.com/in/jorge-torres-maldonado-7b69a4275/) &nbsp;·&nbsp; [Repositories ↗](https://github.com/Almejandro04?tab=repositories)
 
-These are team projects. The links below show my specific contributions.
+## <img src="./assets/arch-mark.svg" width="33" height="24" alt=""> 02 · Selected work
+
+A selection of collaborative projects, with links to my individual contributions.
 
 ### [Data Acquisition](https://github.com/Vladimirjon/Data_Acquisition)
 **Python · BeautifulSoup · Ollama / Qwen3 4B · pytest · Ruff · Information Retrieval**
@@ -45,9 +42,9 @@ I developed a metrics dashboard to compare seven retrieval configurations and re
 
 </details>
 
-## Technical toolkit
+## <img src="./assets/arch-mark.svg" width="33" height="24" alt=""> 03 · Technical toolkit
 
-- **Backend/data:** Python, Flask, Waitress, SQL Server, Oracle SQLPlus, Streamlit
+- **Backend & data:** Python, Flask, Waitress, SQL Server, Oracle SQLPlus, Streamlit
 - **Automation & quality:** Azure DevOps Server, Azure Pipelines, PowerShell, Git, GitHub Actions, pytest, Ruff, n8n
 - **Cloud and web:** OCI Foundations, Supabase, Windows Server, JavaScript
 
