@@ -1,4 +1,9 @@
-# Hi, I'm Jorge Torres
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-static.jpg">
+  <img src="./assets/banner-motion.gif" width="100%" alt="Jorge Torres — Computer Science · Python, Data and Automation">
+</picture>
+
+## About me
 
 Computer Science student (7th semester) at **Escuela Politécnica Nacional**, Quito, Ecuador. I build software that connects data, automation and reliable applications.
 
